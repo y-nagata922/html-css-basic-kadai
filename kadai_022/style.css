@@ -79,7 +79,7 @@ a:hover{
   p{
     font-size: 25px;
   }
-  #parent {
-         display: inline-block;
+  #parent{
+    flex-direction: column;
   }
 }
